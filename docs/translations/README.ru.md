@@ -2,7 +2,7 @@
 
 ## Быстрый старт (2 минуты, без хранилища данных)
 
-Впервые используете Gulliver? Начните с [пошагового руководства](docs/tutorial.md) на демо-базе (inspect → preflight → lint → fix → rehearse → run → receipt).
+Впервые используете Gulliver? Начните с [пошагового руководства](../../docs/tutorial.md) на демо-базе (inspect → preflight → lint → fix → rehearse → run → receipt).
 
 ```bash
 pip install gulliver-mcp
@@ -46,7 +46,7 @@ uvx gulliver-mcp --dsn path/to/warehouse.duckdb
 npx -y gulliver-mcp --dsn path/to/warehouse.duckdb
 ```
 
-Укажите базу через `--dsn` или [`gulliver.toml`](#configuration) с подключениями и лимитами (`--config`).
+Укажите базу через `--dsn` или [`gulliver.toml`](../../README.md#configuration) с подключениями и лимитами (`--config`).
 Нет хранилища? Выполните `gulliver demo` и используйте `gulliver_demo.duckdb`.
 
 ### Claude Code
